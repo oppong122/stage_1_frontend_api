@@ -1,0 +1,14 @@
+.page_content {
+  margin: 0 auto;
+  width: 1440px;
+
+  background-color: #f5f6f7;
+}
+
+.page_section {
+  padding-top: 80px;
+  margin-top: -80px;
+  background: no-repeat;
+  background-image: url("../../assets/explorer.png");
+  color: #ffffff;
+}

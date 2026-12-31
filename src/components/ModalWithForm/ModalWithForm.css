@@ -1,0 +1,120 @@
+.modal {
+  display: flex;
+  position: fixed;
+  pointer-events: none;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  right: 0;
+  visibility: hidden;
+  opacity: 0;
+  z-index: 1;
+  padding: 19px;
+  background-color: rgba(0, 0, 0, 0.5);
+  transition: opacity 1s ease-in-out;
+}
+
+.modal_opened {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+}
+
+.modal_container {
+  background-color: #fff;
+  width: 430px;
+  border-radius: 16px;
+  margin: auto;
+  position: relative;
+}
+
+.modal_form {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  padding: 0 36px 28px 36px;
+}
+
+.modal_title {
+  font-family: "Roboto";
+  font-weight: 400;
+  font-size: 24px;
+  color: #1a1b22;
+  width: 86px;
+  height: 32px;
+  margin: 34px 36px 22px;
+}
+
+.modal_close-button {
+  padding: 0;
+  cursor: pointer;
+  width: 40px;
+  height: 40px;
+  background-color: transparent;
+  border: none;
+  position: absolute;
+  top: -45px;
+  right: -45px;
+  transition: opacity 2s ease-out;
+}
+
+.modal_form-label {
+  display: flex;
+  flex-direction: column;
+  color: #2f71e5;
+  width: 358px;
+  height: 47px;
+  margin-bottom: 22px;
+}
+
+.modal_form-label2 {
+  display: flex;
+  flex-direction: column;
+  color: #2f71e5;
+  width: 358px;
+  height: 47px;
+  margin-bottom: 39px;
+}
+
+.modal_form-input {
+  border: 0;
+  border-bottom: 1px solid;
+  color: #b6bcbf;
+  box-sizing: border-box;
+}
+
+.signin_signup-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: #1a1b22;
+}
+.modal_submit {
+  width: 359px;
+  height: 64px;
+  border: 0;
+  border-radius: 100px;
+  margin: 0;
+  padding: 0;
+  color: #fff;
+  background-color: #2f71e5;
+}
+.sign_up-button {
+  background-color: #fff;
+  border: 0;
+  padding: 0;
+  color: #2f71e5;
+}
+
+.secondary_button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 16px;
+}
+
+.modal__submit:disabled {
+  color: #b6bcbf;
+  opacity: 0.5;
+  cursor: not-allowed;
+}

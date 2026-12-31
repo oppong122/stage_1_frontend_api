@@ -1,0 +1,59 @@
+.about_page {
+  display: flex;
+  position: relative;
+  height: 624px;
+  width: 1400px;
+  background-color: #ffffff;
+  padding: 0 20px 0 20px;
+}
+
+.about_image {
+  width: 464px;
+  margin: 80px 56px 80px 84px;
+}
+.about_image_b {
+  position: relative;
+}
+
+.image_text {
+  font-family: "Roboto";
+  font-weight: 400;
+  font-size: 20px;
+  position: absolute;
+  color: white;
+  bottom: 244px;
+  left: 210px;
+  display: flex;
+  width: 269px;
+  margin: 0;
+  align-items: center;
+  flex-direction: column;
+}
+.about_content {
+  margin-top: 131px;
+  width: 600px;
+}
+
+.about_title {
+  font-family: "Roboto Slab";
+  font-weight: 400;
+  font-size: 40px;
+  line-height: 46px;
+  margin: 0 0 24px 0;
+}
+
+.about_block {
+  font-family: Roboto;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 24px;
+  margin: 0;
+}
+
+.about_sub-block {
+  font-family: Roboto;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 24px;
+  margin: 24px 0 0 0;
+}

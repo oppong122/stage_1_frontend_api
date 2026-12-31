@@ -1,0 +1,36 @@
+.header {
+  padding: 0 20px 0 20px;
+  display: flex;
+  justify-content: space-between;
+  height: 80px;
+  flex-direction: row;
+  align-items: center;
+  border-bottom: 1px solid #ffffff30;
+}
+
+.header_sub {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  gap: 42px;
+}
+
+.header_title {
+  margin-left: 79px;
+  color: #fff;
+}
+
+.sign_in-button {
+  width: 176px;
+  height: 48px;
+  margin-right: 79px;
+  border-radius: 100px;
+  border: 1px;
+}
+
+.header__link-active {
+  border-top: 3px solid transparent;
+  border-bottom: 3px solid white;
+  padding: 26px 0 26px 0;
+}
