@@ -1,0 +1,11 @@
+.Demo {
+  color: red;
+  font-size: 20px;
+  display: flex;
+  flex-direction: column;
+}
+.stop_butto {
+  color: red;
+  width: 55px;
+  background-color: black;
+}
